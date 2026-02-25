@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #0f172a;
+    transition: 0.5s;
+}
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+body.dark .navbar {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.logo-apple {
+    width: 25px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+    position: relative;
+}
+
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #84cc16;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: currentColor;
+    transition: 0.3s;
+}
+
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 8%;
+        width: auto;
+        min-width: 170px;
+        padding: 18px 22px;
+        flex-direction: column;
+        gap: 18px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-10px);
+        transition: 0.3s ease;
+    }
+
+    body.dark .nav-links {
+        background: #1e293b;
+    }
+
+    .nav-links.active {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+#themeToggle {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 120px 20px;
+    background: radial-gradient(circle at top right, #84cc16 0%, transparent 40%);
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-weight: 300;
+}
+
+.label {
+    padding: 14px 16px;
+    border: none;
+    border-radius: 40px;
+    background: #84cc16;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-image img {
+    width: 300px;
+    animation: float 4s ease-in-out infinite;
+    transition: 0.5s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+.features {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    width: 250px;
+    padding: 30px;
+    border-radius: 20px;
+    background: white;
+    transition: 0.4s;
+}
+
+body.dark .feature {
+    background: #1e293b;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+}
+
+
+.shop {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.color-options {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.color-options button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.color-options button:hover {
+    transform: scale(1.2);
+}
+
+.black {
+    background: #000;
+}
+
+.green {
+    background: #84cc16;
+}
+
+.red {
+    background: #f02626;
+}
+
+
+.footer {
+    padding: 40px;
+    text-align: center;
+    background: #84cc16;
+    color: white;
+}
+
+
+@media(max-width:768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+}

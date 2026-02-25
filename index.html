@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/assets/apple.png" />
+    <title>REDAPPLE - Prescribe Your Life</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img class="logo-apple" src="assets/apple.png" alt="" />REDAPPLE
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="products.html">Our Product</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button id="themeToggle">🌙</button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Prescribe Your Life.</h1>
+        <p>Premium smart hydration bottle designed for modern lifestyle.</p>
+
+        <h2 class="label">Choose Your Style</h2>
+
+        <div class="color-options">
+          <button
+            onclick="changeBottle('assets/black-bottle.png')"
+            class="black"
+          ></button>
+          <button
+            onclick="changeBottle('assets/green-bottle.png')"
+            class="green"
+          ></button>
+          <button
+            onclick="changeBottle('assets/red-apple.png')"
+            class="red"
+          ></button>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img id="mainBottle" src="assets/green-bottle.png" alt="Bottle" />
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Why REDAPPLE?</h2>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>Eco Friendly</h3>
+          <p>Made with sustainable premium materials.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Minimal Design</h3>
+          <p>Clean aesthetic crafted for modern users.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Temperature Lock</h3>
+          <p>Keeps drinks cold for 24 hours.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <img src="assets/apple.png" alt="" class="logo-apple" />
+      <h3>REDAPPLE</h3>
+      <p>Hydrate Smart. Live Pure.</p>
+      <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
